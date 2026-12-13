@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>शुभ गृह प्रवेश | राजमणि देवी निवास — 16 दिसम्बर 2026</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Serif+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivoryCanvas: '#FBF9F5',
+            champagneSilk: '#F3ECE1',
+            marbleTaupe: '#C7B59E',
+            warmBronze: '#7C5D38',
+            deepUmber: '#3E2B16',
+            antiqueGold: '#A8792A',
+            shimmerGold: '#D6B162',
+          },
+          fontFamily: {
+            hindi: ['"Noto Serif Devanagari"', 'serif'],
+            displayHi: ['"Rozha One"', 'serif'],
+            royal: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-ivory: #FBF9F5;
+      --text-umber: #3E2B16;
+      --text-bronze: #7C5D38;
+      --accent-gold: #A8792A;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--text-umber);
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+    }
+
+    .fluid-marble-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(ellipse 80% 55% at 18% 16%, rgba(182, 160, 132, 0.44) 0%, rgba(226, 214, 198, 0.16) 52%, transparent 78%),
+        radial-gradient(ellipse 75% 55% at 88% 32%, rgba(255, 255, 255, 0.96) 0%, rgba(246, 240, 231, 0.45) 55%, transparent 82%),
+        radial-gradient(ellipse 85% 60% at 24% 68%, rgba(173, 148, 117, 0.38) 0%, rgba(225, 212, 194, 0.18) 54%, transparent 80%),
+        radial-gradient(ellipse 75% 55% at 82% 85%, rgba(255, 255, 255, 0.92) 0%, rgba(235, 224, 208, 0.25) 58%, transparent 82%),
+        linear-gradient(170deg, #FDFBF8 0%, #EFE6D8 42%, #FAF6EF 72%, #E9DEC9 100%);
+    }
+
+    .water-droplet {
+      position: fixed;
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: -1;
+      background: radial-gradient(circle at 30% 26%, rgba(255,255,255,0.98) 0%, rgba(249,245,238,0.72) 42%, rgba(176,152,122,0.36) 82%, rgba(124,93,56,0.42) 100%);
+      box-shadow: inset -3px -4px 8px rgba(124,93,56,0.24), inset 3px 3px 6px rgba(255,255,255,0.95), 0 8px 18px rgba(62,43,22,0.12);
+    }
+
+    .royal-gold-text {
+      background: linear-gradient(135deg, #5C401E 0%, #A8792A 32%, #C99E48 54%, #7C5D38 78%, #4A3216 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .ornamental-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(168,121,42,0.42) 50%, transparent 100%);
+    }
+
+    .ganesha-video-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 390px;
+      aspect-ratio: 16 / 10;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      -webkit-mask-image: radial-gradient(ellipse 68% 66% at 50% 50%, #000 55%, transparent 96%);
+      mask-image: radial-gradient(ellipse 68% 66% at 50% 50%, #000 55%, transparent 96%);
+    }
+    .ganesha-video-blend {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      mix-blend-mode: multiply;
+      filter: invert(1) hue-rotate(180deg) saturate(1.48) contrast(1.18);
+      pointer-events: none;
+    }
+
+    .btn-gold-foil {
+      background: linear-gradient(135deg, #8F6729 0%, #C59B45 50%, #7C5D38 100%);
+      color: #FFFDF9;
+      box-shadow: 0 10px 26px -6px rgba(124,93,56,0.48), inset 0 1px 1px rgba(255,250,235,0.6);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+    }
+    .btn-gold-foil:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px -6px rgba(168,121,42,0.58), inset 0 1px 1px rgba(255,255,255,0.75);
+      filter: brightness(1.04);
+    }
+    .btn-gold-foil:active { transform: translateY(0); }
+
+    .wave-bar {
+      width: 3px;
+      border-radius: 999px;
+      background-color: currentColor;
+      transition: height 0.2s ease;
+    }
+    .is-playing .wave-bar:nth-child(1) { animation: soundWave 0.85s ease-in-out infinite; }
+    .is-playing .wave-bar:nth-child(2) { animation: soundWave 0.60s ease-in-out infinite 0.15s; }
+    .is-playing .wave-bar:nth-child(3) { animation: soundWave 0.75s ease-in-out infinite 0.30s; }
+    .is-playing .wave-bar:nth-child(4) { animation: soundWave 0.65s ease-in-out infinite 0.10s; }
+    @keyframes soundWave {
+      0%, 100% { height: 4px; }
+      50% { height: 15px; }
+    }
+
+    #scratchCanvas { touch-action: none; cursor: grab; }
+    #scratchCanvas:active { cursor: grabbing; }
+
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 60;
+    }
+
+    .tabular-clock { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-warmBronze selection:text-white">
+
+  <!-- Background -->
+  <div class="fluid-marble-bg" aria-hidden="true">
+    <svg class="w-full h-full opacity-65" viewBox="0 0 800 1600" preserveAspectRatio="xMidYMid slice" fill="none">
+      <defs>
+        <linearGradient id="taupeRibbon1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#B59F84" stop-opacity="0.42" />
+          <stop offset="50%" stop-color="#DFD3C3" stop-opacity="0.20" />
+          <stop offset="100%" stop-color="#9A8060" stop-opacity="0.34" />
+        </linearGradient>
+        <linearGradient id="taupeRibbon2" x1="100%" y1="10%" x2="0%" y2="90%">
+          <stop offset="0%" stop-color="#C2AE95" stop-opacity="0.35" />
+          <stop offset="60%" stop-color="#EFE7DC" stop-opacity="0.12" />
+          <stop offset="100%" stop-color="#A88E6D" stop-opacity="0.28" />
+        </linearGradient>
+        <linearGradient id="goldHairline" x1="10%" y1="0%" x2="90%" y2="100%">
+          <stop offset="0%" stop-color="#C59B45" stop-opacity="0.06" />
+          <stop offset="48%" stop-color="#A8792A" stop-opacity="0.34" />
+          <stop offset="100%" stop-color="#7C5D38" stop-opacity="0.06" />
+        </linearGradient>
+      </defs>
+      <path d="M-80,90 C180,240 270,510 120,820 C-10,1080 290,1320 510,1640 L-120,1640 Z" fill="url(#taupeRibbon1)" />
+      <path d="M880,140 C610,320 520,610 680,920 C810,1170 530,1410 360,1640 L900,1640 Z" fill="url(#taupeRibbon2)" />
+      <path d="M135,0 C245,320 75,620 280,940 C430,1180 185,1410 315,1600" stroke="url(#goldHairline)" stroke-width="2" />
+      <path d="M660,0 C535,360 715,690 510,1010 C365,1235 590,1440 485,1600" stroke="url(#goldHairline)" stroke-width="1.5" />
+    </svg>
+
+    <div class="water-droplet w-8 h-8 top-[16%] left-[14%] opacity-85"></div>
+    <div class="water-droplet w-3.5 h-3.5 top-[12%] left-[21%] opacity-75"></div>
+    <div class="water-droplet w-5 h-5 top-[31%] right-[12%] opacity-80"></div>
+    <div class="water-droplet w-7 h-7 top-[56%] left-[9%] opacity-75"></div>
+    <div class="water-droplet w-4 h-4 top-[68%] right-[15%] opacity-80"></div>
+    <div class="water-droplet w-6 h-6 bottom-[10%] left-[18%] opacity-80"></div>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- Toast -->
+  <div id="statusToast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-5 py-2.5 rounded-full bg-deepUmber/95 text-ivoryCanvas text-xs sm:text-sm font-medium shadow-xl backdrop-blur-md">
+    <span id="toastIcon">✨</span>
+    <span id="toastMsg">Message</span>
+  </div>
+
+  <!-- Background music.
+       Browser upar se neeche tak sources try karta hai.
+       Apni file ka naam inme se kisi ek se match kar dein (components folder mein). -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="components/Audio.mp3" type="audio/mpeg" />
+    <source src="components/Audio.mpeg" type="audio/mpeg" />
+  </audio>
+
+  <!-- Top controls -->
+  <header class="sticky top-0 z-40 px-4 py-3 backdrop-blur-sm bg-ivoryCanvas/45">
+    <div class="max-w-xl mx-auto flex items-center justify-between gap-2">
+      <button
+        id="langToggleBtn"
+        onclick="cycleLanguageMode()"
+        class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/80 hover:bg-white text-deepUmber shadow-sm backdrop-blur-md transition"
+      >
+        <span class="text-antiqueGold font-bold">अ / A</span>
+        <span id="langLabel">हिंदी + English</span>
+      </button>
+
+      <button
+        id="musicToggleBtn"
+        onclick="toggleBgMusic()"
+        class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold btn-gold-foil shadow-md transition"
+        aria-label="Toggle Background Flute Music"
+      >
+        <div id="soundWaveBars" class="flex items-end gap-[2.5px] h-3.5 text-white">
+          <span class="wave-bar h-1.5"></span>
+          <span class="wave-bar h-3"></span>
+          <span class="wave-bar h-2"></span>
+          <span class="wave-bar h-2.5"></span>
+        </div>
+        <span id="musicStatusLabel">Play Flute</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-xl mx-auto px-5 sm:px-8 pt-2 pb-20 space-y-12 text-center">
+
+    <!-- 1. Header + Ganesha video -->
+    <section class="space-y-3 pt-2">
+      <p class="font-hindi text-lg sm:text-xl font-bold text-warmBronze tracking-widest">
+        ॥ श्री गणेशाय नमः ॥
+      </p>
+
+      <div class="ganesha-video-wrapper">
+        <video
+          id="ganeshaVideo"
+          class="ganesha-video-blend"
+          src="components/Video.mp4"
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="auto"
+          onerror="handleVideoError()"
+        ></video>
+
+        <div id="ganeshaVideoFallback" class="hidden flex-col items-center justify-center text-center p-4">
+          <svg viewBox="0 0 220 220" class="w-44 h-44 drop-shadow-md" fill="none">
+            <path d="M88 58 C95 46, 125 46, 132 58" stroke="#A8792A" stroke-width="4" stroke-linecap="round"/>
+            <path d="M94 48 C100 40, 120 40, 126 48" stroke="#C59B45" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M84 74 C88 60, 132 60, 136 74 C139 90, 122 100, 110 112 C95 126, 88 145, 105 160 C118 170, 138 162, 136 148" stroke="#A8792A" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M82 78 C64 70, 52 88, 60 108 C65 120, 78 118, 86 108" stroke="#C59B45" stroke-width="4" stroke-linecap="round"/>
+            <path d="M138 78 C156 70, 168 88, 160 108 C155 120, 142 118, 134 108" stroke="#C59B45" stroke-width="4" stroke-linecap="round"/>
+            <path d="M74 176 C94 190, 128 190, 148 176" stroke="#A8792A" stroke-width="4.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Fallback pickers (sirf tab dikhte hain jab local file load na ho) -->
+      <div id="mediaFallbackTriggers" class="hidden flex-wrap items-center justify-center gap-3 text-[11px] text-warmBronze">
+        <label id="videoPickerLabel" class="hidden cursor-pointer underline hover:text-deepUmber">
+          📹 Select Video
+          <input type="file" accept="video/*" class="hidden" onchange="attachLocalVideo(event)" />
+        </label>
+        <label id="audioPickerLabel" class="hidden cursor-pointer underline hover:text-deepUmber">
+          🎵 Select Music (Flute MP3)
+          <input type="file" accept="audio/*" class="hidden" onchange="attachLocalAudio(event)" />
+        </label>
+      </div>
+
+      <div class="space-y-0.5">
+        <h2 class="font-hindi text-2xl sm:text-3xl font-bold text-warmBronze">गृह प्रवेश</h2>
+        <p class="font-royal text-sm sm:text-base tracking-[0.26em] uppercase text-antiqueGold font-bold">Housewarming Ceremony</p>
+      </div>
+
+      <div class="pt-2 pb-1">
+        <h1 class="font-displayHi text-4xl sm:text-5xl royal-gold-text tracking-wide leading-tight">राजमणि देवी निवास</h1>
+        <p class="font-royal text-sm sm:text-base tracking-[0.24em] uppercase text-deepUmber/85 font-bold mt-1">Rajmani Devi Niwas</p>
+      </div>
+
+      <div class="max-w-md mx-auto space-y-2.5 pt-2">
+        <p class="lang-hi font-hindi text-base sm:text-lg leading-relaxed text-deepUmber">
+          “ईश्वर की असीम अनुकम्पा से हमारे नवनिर्मित मकान का
+          <span class="font-bold text-antiqueGold">'शुभ गृह प्रवेश'</span> के अवसर पर आप सादर आमंत्रित हैं।
+          कृपया सपरिवार पधार कर हमें अनुग्रहित करें।”
+        </p>
+        <p class="lang-en text-xs sm:text-sm leading-relaxed text-warmBronze italic">
+          "By the boundless grace of the Almighty, you are cordially invited with your family to the auspicious
+          <span class="font-semibold text-deepUmber">Griha Pravesh (Housewarming)</span> ceremony of our newly built home. Please grace us with your presence."
+        </p>
+      </div>
+    </section>
+
+    <div class="ornamental-divider w-4/5 mx-auto"></div>
+
+    <!-- 2. Scratch card -->
+    <section class="space-y-4">
+      <div class="space-y-1">
+        <p class="font-hindi text-lg sm:text-xl font-bold text-deepUmber">शुभ तिथि देखने के लिए स्क्रैच करें</p>
+        <p class="text-xs sm:text-sm text-warmBronze font-medium">Scratch Here to Reveal the Auspicious Date</p>
+      </div>
+
+      <div id="scratchBox" class="relative mx-auto w-full max-w-sm h-36 sm:h-40 rounded-2xl overflow-hidden shadow-lg bg-white/70 backdrop-blur-md select-none">
+        <div class="absolute inset-0 flex flex-col items-center justify-center p-4 text-center">
+          <p class="font-displayHi text-2xl sm:text-3xl royal-gold-text tracking-wide">दिनांक: 16 दिसम्बर 2026</p>
+          <p class="font-royal text-base sm:text-lg font-bold text-deepUmber mt-1.5">Wednesday, December 16, 2026</p>
+        </div>
+        <canvas id="scratchCanvas" class="absolute inset-0 w-full h-full z-10 transition-opacity duration-700"></canvas>
+      </div>
+
+      <div class="max-w-sm mx-auto flex items-center justify-between text-xs text-warmBronze px-1">
+        <span id="scratchPercentText">Scratched: 0% (60% to reveal)</span>
+        <button
+          id="revealNowBtn"
+          onclick="finishScratchReveal(true)"
+          class="font-semibold text-antiqueGold underline hover:text-deepUmber transition"
+        >
+          Tap to Reveal
+        </button>
+      </div>
+    </section>
+
+    <div class="ornamental-divider w-4/5 mx-auto"></div>
+
+    <!-- 3. Countdown -->
+    <section class="space-y-4">
+      <div class="space-y-1">
+        <h2 class="font-hindi text-xl sm:text-2xl font-bold text-deepUmber">शुभ मुहूर्त में शेष समय</h2>
+        <p class="font-royal text-xs sm:text-sm tracking-[0.18em] uppercase text-warmBronze font-bold">
+          Countdown to Pooja Commencement • 16 Dec 2026, 05:00 AM IST
+        </p>
+      </div>
+
+      <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto pt-1">
+        <div class="py-3.5 px-2 rounded-2xl bg-white/70 backdrop-blur-sm shadow-sm">
+          <div id="cdDays" class="tabular-clock font-royal text-3xl sm:text-4xl font-bold text-deepUmber leading-none">00</div>
+          <div class="text-[11px] sm:text-xs font-bold text-warmBronze mt-2 font-hindi">दिन / Days</div>
+        </div>
+        <div class="py-3.5 px-2 rounded-2xl bg-white/70 backdrop-blur-sm shadow-sm">
+          <div id="cdHours" class="tabular-clock font-royal text-3xl sm:text-4xl font-bold text-deepUmber leading-none">00</div>
+          <div class="text-[11px] sm:text-xs font-bold text-warmBronze mt-2 font-hindi">घंटे / Hours</div>
+        </div>
+        <div class="py-3.5 px-2 rounded-2xl bg-white/70 backdrop-blur-sm shadow-sm">
+          <div id="cdMinutes" class="tabular-clock font-royal text-3xl sm:text-4xl font-bold text-deepUmber leading-none">00</div>
+          <div class="text-[11px] sm:text-xs font-bold text-warmBronze mt-2 font-hindi">मिनट / Mins</div>
+        </div>
+        <div class="py-3.5 px-2 rounded-2xl bg-white/70 backdrop-blur-sm shadow-sm">
+          <div id="cdSeconds" class="tabular-clock font-royal text-3xl sm:text-4xl font-bold text-deepUmber leading-none">00</div>
+          <div class="text-[11px] sm:text-xs font-bold text-warmBronze mt-2 font-hindi">सेकंड / Secs</div>
+        </div>
+      </div>
+
+      <p id="cdDoneMsg" class="hidden font-hindi text-lg font-bold text-antiqueGold">
+        🙏 शुभ मुहूर्त आरम्भ हो चुका है 🙏
+      </p>
+    </section>
+
+    <div class="ornamental-divider w-4/5 mx-auto"></div>
+
+    <!-- 4. Closing -->
+    <section class="space-y-3">
+      <p class="font-hindi text-lg sm:text-xl font-bold text-deepUmber">आपके दर्शनाभिलाषी</p>
+      <p class="font-displayHi text-2xl royal-gold-text">राजमणि देवी निवास परिवार</p>
+      <p class="font-hindi text-sm text-warmBronze">
+        <!-- Yahan apna pata / venue / phone number likhein -->
+        स्थान एवं संपर्क विवरण यहाँ जोड़ें
+      </p>
+      <p class="font-hindi text-base text-antiqueGold font-bold">॥ जय श्री राम ॥</p>
+    </section>
+  </main>
+
+  <script>
+    /* ---------- helpers ---------- */
+    const $ = (id) => document.getElementById(id);
+    let toastTimer;
+    function showToast(msg, icon = '✨') {
+      const t = $('statusToast');
+      $('toastMsg').textContent = msg;
+      $('toastIcon').textContent = icon;
+      t.classList.remove('hidden');
+      t.classList.add('inline-flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        t.classList.add('hidden');
+        t.classList.remove('inline-flex');
+      }, 2600);
+    }
+
+    /* ---------- background music ---------- */
+    const bgMusic = $('bgMusic');
+
+    function setMusicUI(playing) {
+      $('soundWaveBars').classList.toggle('is-playing', playing);
+      $('musicStatusLabel').textContent = playing ? 'Playing Flute' : 'Play Flute';
+    }
+
+    function toggleBgMusic() {
+      if (bgMusic.paused) {
+        bgMusic.play().then(() => setMusicUI(true)).catch(() => {
+          showToast('Audio file nahi mili. Path check karein.', '⚠️');
+          showAudioPicker();
+        });
+      } else {
+        bgMusic.pause();
+        setMusicUI(false);
+      }
+    }
+
+    // Browser autoplay block karta hai: pehle seedha try, fail ho to pehle touch/click par chalao
+    const unlockEvents = ['click', 'touchstart', 'keydown', 'scroll'];
+    function unlockAndPlay() {
+      bgMusic.play().then(() => setMusicUI(true)).catch(() => {});
+      unlockEvents.forEach((e) => document.removeEventListener(e, unlockAndPlay));
+    }
+    bgMusic.play().then(() => setMusicUI(true)).catch(() => {
+      unlockEvents.forEach((e) => document.addEventListener(e, unlockAndPlay, { once: true, passive: true }));
+    });
+
+    // Agar koi source load na ho to manual picker dikhao
+    function showAudioPicker() {
+      $('mediaFallbackTriggers').classList.remove('hidden');
+      $('mediaFallbackTriggers').classList.add('flex');
+      $('audioPickerLabel').classList.remove('hidden');
+    }
+    const audioSources = bgMusic.querySelectorAll('source');
+    audioSources[audioSources.length - 1].addEventListener('error', showAudioPicker);
+
+    function attachLocalAudio(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      bgMusic.src = URL.createObjectURL(file);
+      bgMusic.load();
+      bgMusic.play().then(() => {
+        setMusicUI(true);
+        showToast('Music chal raha hai', '🎵');
+      }).catch(() => showToast('Play karne ke liye music button dabayein', '🎵'));
+    }
+
+    /* ---------- video fallback ---------- */
+    function handleVideoError() {
+      $('ganeshaVideo').classList.add('hidden');
+      const fb = $('ganeshaVideoFallback');
+      fb.classList.remove('hidden');
+      fb.classList.add('flex');
+      $('mediaFallbackTriggers').classList.remove('hidden');
+      $('mediaFallbackTriggers').classList.add('flex');
+      $('videoPickerLabel').classList.remove('hidden');
+    }
+    function attachLocalVideo(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const v = $('ganeshaVideo');
+      v.src = URL.createObjectURL(file);
+      v.classList.remove('hidden');
+      $('ganeshaVideoFallback').classList.add('hidden');
+      $('ganeshaVideoFallback').classList.remove('flex');
+      v.play().catch(() => {});
+    }
+
+    /* ---------- language toggle ---------- */
+    const langModes = [
+      { label: 'हिंदी + English', hi: true, en: true },
+      { label: 'सिर्फ़ हिंदी', hi: true, en: false },
+      { label: 'English only', hi: false, en: true },
+    ];
+    let langIndex = 0;
+    function cycleLanguageMode() {
+      langIndex = (langIndex + 1) % langModes.length;
+      const m = langModes[langIndex];
+      $('langLabel').textContent = m.label;
+      document.querySelectorAll('.lang-hi').forEach((el) => (el.style.display = m.hi ? '' : 'none'));
+      document.querySelectorAll('.lang-en').forEach((el) => (el.style.display = m.en ? '' : 'none'));
+    }
+
+    /* ---------- confetti ---------- */
+    const confettiCanvas = $('confettiCanvas');
+    const cctx = confettiCanvas.getContext('2d');
+    let particles = [];
+    let confettiRunning = false;
+
+    function resizeConfetti() {
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeConfetti);
+    resizeConfetti();
+
+    function launchConfetti() {
+      const colors = ['#A8792A', '#D6B162', '#C59B45', '#7C5D38', '#FFFFFF', '#E9DEC9'];
+      for (let i = 0; i < 140; i++) {
+        particles.push({
+          x: window.innerWidth / 2,
+          y: window.innerHeight / 3,
+          vx: (Math.random() - 0.5) * 12,
+          vy: Math.random() * -11 - 2,
+          size: Math.random() * 6 + 4,
+          rot: Math.random() * Math.PI,
+          vr: (Math.random() - 0.5) * 0.3,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          life: 0,
+        });
+      }
+      if (!confettiRunning) {
+        confettiRunning = true;
+        requestAnimationFrame(stepConfetti);
+      }
+    }
+    function stepConfetti() {
+      cctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      particles.forEach((p) => {
+        p.vy += 0.28;
+        p.x += p.vx;
+        p.y += p.vy;
+        p.rot += p.vr;
+        p.life++;
+        cctx.save();
+        cctx.translate(p.x, p.y);
+        cctx.rotate(p.rot);
+        cctx.globalAlpha = Math.max(0, 1 - p.life / 150);
+        cctx.fillStyle = p.color;
+        cctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+        cctx.restore();
+      });
+      particles = particles.filter((p) => p.life < 150 && p.y < confettiCanvas.height + 20);
+      if (particles.length) {
+        requestAnimationFrame(stepConfetti);
+      } else {
+        confettiRunning = false;
+        cctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      }
+    }
+
+    /* ---------- scratch card ---------- */
+    const scratchCanvas = $('scratchCanvas');
+    const sctx = scratchCanvas.getContext('2d', { willReadFrequently: true });
+    let scratching = false;
+    let revealed = false;
+    let lastCheck = 0;
+
+    function paintFoil() {
+      const box = $('scratchBox');
+      const w = box.clientWidth;
+      const h = box.clientHeight;
+      const dpr = window.devicePixelRatio || 1;
+      scratchCanvas.width = w * dpr;
+      scratchCanvas.height = h * dpr;
+      sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      sctx.globalCompositeOperation = 'source-over';
+
+      const g = sctx.createLinearGradient(0, 0, w, h);
+      g.addColorStop(0, '#CDB58A');
+      g.addColorStop(0.3, '#F1E2B8');
+      g.addColorStop(0.5, '#D6B162');
+      g.addColorStop(0.75, '#F3E7C6');
+      g.addColorStop(1, '#B8934F');
+      sctx.fillStyle = g;
+      sctx.fillRect(0, 0, w, h);
+
+      // soft sparkle dots
+      for (let i = 0; i < 70; i++) {
+        sctx.fillStyle = `rgba(255,255,255,${Math.random() * 0.35})`;
+        sctx.beginPath();
+        sctx.arc(Math.random() * w, Math.random() * h, Math.random() * 2.2 + 0.4, 0, Math.PI * 2);
+        sctx.fill();
+      }
+
+      sctx.fillStyle = 'rgba(92,64,30,0.85)';
+      sctx.font = '600 15px "Plus Jakarta Sans", sans-serif';
+      sctx.textAlign = 'center';
+      sctx.textBaseline = 'middle';
+      sctx.fillText('✨ Scratch Here ✨', w / 2, h / 2);
+    }
+
+    function scratchAt(clientX, clientY) {
+      const rect = scratchCanvas.getBoundingClientRect();
+      const x = clientX - rect.left;
+      const y = clientY - rect.top;
+      sctx.globalCompositeOperation = 'destination-out';
+      sctx.beginPath();
+      sctx.arc(x, y, 22, 0, Math.PI * 2);
+      sctx.fill();
+    }
+
+    function checkScratchProgress() {
+      const now = performance.now();
+      if (now - lastCheck < 120) return;
+      lastCheck = now;
+      const { width, height } = scratchCanvas;
+      const data = sctx.getImageData(0, 0, width, height).data;
+      let cleared = 0;
+      let total = 0;
+      for (let i = 3; i < data.length; i += 16) { // har 4th pixel sample
+        total++;
+        if (data[i] < 128) cleared++;
+      }
+      const pct = Math.round((cleared / total) * 100);
+      $('scratchPercentText').textContent = `Scratched: ${pct}% (60% to reveal)`;
+      if (pct >= 60) finishScratchReveal(false);
+    }
+
+    function finishScratchReveal(manual) {
+      if (revealed) return;
+      revealed = true;
+      scratchCanvas.style.opacity = '0';
+      scratchCanvas.style.pointerEvents = 'none';
+      $('scratchPercentText').textContent = 'Date revealed 🎉';
+      $('revealNowBtn').classList.add('hidden');
+      launchConfetti();
+      showToast('शुभ तिथि: 16 दिसम्बर 2026', '🙏');
+    }
+
+    scratchCanvas.addEventListener('pointerdown', (e) => {
+      if (revealed) return;
+      scratching = true;
+      scratchCanvas.setPointerCapture(e.pointerId);
+      scratchAt(e.clientX, e.clientY);
+    });
+    scratchCanvas.addEventListener('pointermove', (e) => {
+      if (!scratching || revealed) return;
+      scratchAt(e.clientX, e.clientY);
+      checkScratchProgress();
+    });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach((ev) =>
+      scratchCanvas.addEventListener(ev, () => {
+        if (scratching) checkScratchProgress();
+        scratching = false;
+      })
+    );
+
+    paintFoil();
+    window.addEventListener('resize', () => { if (!revealed) paintFoil(); });
+
+    /* ---------- countdown ---------- */
+    const targetTime = new Date('2026-12-16T05:00:00+05:30').getTime();
+    const pad = (n) => String(n).padStart(2, '0');
+
+    function tickCountdown() {
+      const diff = targetTime - Date.now();
+      if (diff <= 0) {
+        $('cdDays').textContent = $('cdHours').textContent = $('cdMinutes').textContent = $('cdSeconds').textContent = '00';
+        $('cdDoneMsg').classList.remove('hidden');
+        return;
+      }
+      const s = Math.floor(diff / 1000);
+      $('cdDays').textContent = pad(Math.floor(s / 86400));
+      $('cdHours').textContent = pad(Math.floor((s % 86400) / 3600));
+      $('cdMinutes').textContent = pad(Math.floor((s % 3600) / 60));
+      $('cdSeconds').textContent = pad(s % 60);
+    }
+    tickCountdown();
+    setInterval(tickCountdown, 1000);
+  </script>
+</body>
+</html>
