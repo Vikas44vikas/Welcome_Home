@@ -5,11 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>शुभ गृह प्रवेश | राजमणि देवी निवास — 16 दिसम्बर 2026</title>
 
+  <!-- Google Fonts: Elegant Devanagari & Royal English Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Serif+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet" />
 
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
+
   <script>
     tailwind.config = {
       theme: {
@@ -41,7 +44,11 @@
       --text-bronze: #7C5D38;
       --accent-gold: #A8792A;
     }
-    html { scroll-behavior: smooth; }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       background-color: var(--bg-ivory);
       color: var(--text-umber);
@@ -67,8 +74,17 @@
       border-radius: 9999px;
       pointer-events: none;
       z-index: -1;
-      background: radial-gradient(circle at 30% 26%, rgba(255,255,255,0.98) 0%, rgba(249,245,238,0.72) 42%, rgba(176,152,122,0.36) 82%, rgba(124,93,56,0.42) 100%);
-      box-shadow: inset -3px -4px 8px rgba(124,93,56,0.24), inset 3px 3px 6px rgba(255,255,255,0.95), 0 8px 18px rgba(62,43,22,0.12);
+      background: radial-gradient(
+        circle at 30% 26%,
+        rgba(255, 255, 255, 0.98) 0%,
+        rgba(249, 245, 238, 0.72) 42%,
+        rgba(176, 152, 122, 0.36) 82%,
+        rgba(124, 93, 56, 0.42) 100%
+      );
+      box-shadow:
+        inset -3px -4px 8px rgba(124, 93, 56, 0.24),
+        inset 3px 3px 6px rgba(255, 255, 255, 0.95),
+        0 8px 18px rgba(62, 43, 22, 0.12);
     }
 
     .royal-gold-text {
@@ -80,7 +96,7 @@
 
     .ornamental-divider {
       height: 1px;
-      background: linear-gradient(90deg, transparent 0%, rgba(168,121,42,0.42) 50%, transparent 100%);
+      background: linear-gradient(90deg, transparent 0%, rgba(168, 121, 42, 0.42) 50%, transparent 100%);
     }
 
     .ganesha-video-wrapper {
@@ -95,6 +111,7 @@
       -webkit-mask-image: radial-gradient(ellipse 68% 66% at 50% 50%, #000 55%, transparent 96%);
       mask-image: radial-gradient(ellipse 68% 66% at 50% 50%, #000 55%, transparent 96%);
     }
+
     .ganesha-video-blend {
       width: 100%;
       height: 100%;
@@ -107,15 +124,17 @@
     .btn-gold-foil {
       background: linear-gradient(135deg, #8F6729 0%, #C59B45 50%, #7C5D38 100%);
       color: #FFFDF9;
-      box-shadow: 0 10px 26px -6px rgba(124,93,56,0.48), inset 0 1px 1px rgba(255,250,235,0.6);
+      box-shadow: 0 10px 26px -6px rgba(124, 93, 56, 0.48), inset 0 1px 1px rgba(255, 250, 235, 0.6);
       transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
     }
     .btn-gold-foil:hover {
       transform: translateY(-2px);
-      box-shadow: 0 14px 30px -6px rgba(168,121,42,0.58), inset 0 1px 1px rgba(255,255,255,0.75);
+      box-shadow: 0 14px 30px -6px rgba(168, 121, 42, 0.58), inset 0 1px 1px rgba(255, 255, 255, 0.75);
       filter: brightness(1.04);
     }
-    .btn-gold-foil:active { transform: translateY(0); }
+    .btn-gold-foil:active {
+      transform: translateY(0);
+    }
 
     .wave-bar {
       width: 3px;
@@ -127,13 +146,19 @@
     .is-playing .wave-bar:nth-child(2) { animation: soundWave 0.60s ease-in-out infinite 0.15s; }
     .is-playing .wave-bar:nth-child(3) { animation: soundWave 0.75s ease-in-out infinite 0.30s; }
     .is-playing .wave-bar:nth-child(4) { animation: soundWave 0.65s ease-in-out infinite 0.10s; }
+
     @keyframes soundWave {
       0%, 100% { height: 4px; }
       50% { height: 15px; }
     }
 
-    #scratchCanvas { touch-action: none; cursor: grab; }
-    #scratchCanvas:active { cursor: grabbing; }
+    #scratchCanvas {
+      touch-action: none;
+      cursor: grab;
+    }
+    #scratchCanvas:active {
+      cursor: grabbing;
+    }
 
     #confettiCanvas {
       position: fixed;
@@ -142,12 +167,14 @@
       z-index: 60;
     }
 
-    .tabular-clock { font-variant-numeric: tabular-nums; }
+    .tabular-clock {
+      font-variant-numeric: tabular-nums;
+    }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-warmBronze selection:text-white">
 
-  <!-- Background -->
+  <!-- BACKGROUND LAYER -->
   <div class="fluid-marble-bg" aria-hidden="true">
     <svg class="w-full h-full opacity-65" viewBox="0 0 800 1600" preserveAspectRatio="xMidYMid slice" fill="none">
       <defs>
@@ -181,7 +208,19 @@
     <div class="water-droplet w-6 h-6 bottom-[10%] left-[18%] opacity-80"></div>
   </div>
 
+  <!-- Confetti -->
   <canvas id="confettiCanvas"></canvas>
+
+  <!-- WELCOME SCREEN: is tap se music shuru hota hai (browser autoplay rule ka solution) -->
+  <div id="welcomeOverlay" class="fixed inset-0 z-[70] flex flex-col items-center justify-center gap-5 text-center px-6 bg-ivoryCanvas transition-opacity duration-700">
+    <p class="font-hindi text-lg font-bold text-warmBronze tracking-widest">॥ श्री गणेशाय नमः ॥</p>
+    <h1 class="font-displayHi text-4xl royal-gold-text leading-tight">राजमणि देवी निवास</h1>
+    <p class="font-royal text-sm tracking-[0.24em] uppercase text-deepUmber/85 font-bold">Griha Pravesh Invitation</p>
+    <button onclick="openInvitation()" class="btn-gold-foil mt-4 px-8 py-3.5 rounded-full text-base font-bold font-hindi">
+      🙏 निमंत्रण खोलें
+    </button>
+    <p class="text-xs text-warmBronze">Tap to open the invitation</p>
+  </div>
 
   <!-- Toast -->
   <div id="statusToast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-5 py-2.5 rounded-full bg-deepUmber/95 text-ivoryCanvas text-xs sm:text-sm font-medium shadow-xl backdrop-blur-md">
@@ -189,15 +228,12 @@
     <span id="toastMsg">Message</span>
   </div>
 
-  <!-- Background music.
-       Browser upar se neeche tak sources try karta hai.
-       Apni file ka naam inme se kisi ek se match kar dein (components folder mein). -->
+  <!-- BACKGROUND AUDIO: file components folder mein, naam bilkul chhote akshar mein -->
   <audio id="bgMusic" loop preload="auto">
-    <source src="components/Audio.mp3" type="audio/mpeg" />
-    <source src="components/Audio.mpeg" type="audio/mpeg" />
+    <source src="components/audio.mpeg" type="audio/mpeg" />
   </audio>
 
-  <!-- Top controls -->
+  <!-- TOP CONTROLS -->
   <header class="sticky top-0 z-40 px-4 py-3 backdrop-blur-sm bg-ivoryCanvas/45">
     <div class="max-w-xl mx-auto flex items-center justify-between gap-2">
       <button
@@ -221,14 +257,14 @@
           <span class="wave-bar h-2"></span>
           <span class="wave-bar h-2.5"></span>
         </div>
-        <span id="musicStatusLabel">Play Flute</span>
+        <span id="musicStatusLabel">Play Music</span>
       </button>
     </div>
   </header>
 
   <main class="max-w-xl mx-auto px-5 sm:px-8 pt-2 pb-20 space-y-12 text-center">
 
-    <!-- 1. Header + Ganesha video -->
+    <!-- 1. HEADER + GANESHA VIDEO -->
     <section class="space-y-3 pt-2">
       <p class="font-hindi text-lg sm:text-xl font-bold text-warmBronze tracking-widest">
         ॥ श्री गणेशाय नमः ॥
@@ -238,7 +274,7 @@
         <video
           id="ganeshaVideo"
           class="ganesha-video-blend"
-          src="components/Video.mp4"
+          src="components/video.mp4"
           autoplay
           loop
           muted
@@ -259,7 +295,6 @@
         </div>
       </div>
 
-      <!-- Fallback pickers (sirf tab dikhte hain jab local file load na ho) -->
       <div id="mediaFallbackTriggers" class="hidden flex-wrap items-center justify-center gap-3 text-[11px] text-warmBronze">
         <label id="videoPickerLabel" class="hidden cursor-pointer underline hover:text-deepUmber">
           📹 Select Video
@@ -272,13 +307,21 @@
       </div>
 
       <div class="space-y-0.5">
-        <h2 class="font-hindi text-2xl sm:text-3xl font-bold text-warmBronze">गृह प्रवेश</h2>
-        <p class="font-royal text-sm sm:text-base tracking-[0.26em] uppercase text-antiqueGold font-bold">Housewarming Ceremony</p>
+        <h2 class="font-hindi text-2xl sm:text-3xl font-bold text-warmBronze">
+          गृह प्रवेश
+        </h2>
+        <p class="font-royal text-sm sm:text-base tracking-[0.26em] uppercase text-antiqueGold font-bold">
+          Housewarming Ceremony
+        </p>
       </div>
 
       <div class="pt-2 pb-1">
-        <h1 class="font-displayHi text-4xl sm:text-5xl royal-gold-text tracking-wide leading-tight">राजमणि देवी निवास</h1>
-        <p class="font-royal text-sm sm:text-base tracking-[0.24em] uppercase text-deepUmber/85 font-bold mt-1">Rajmani Devi Niwas</p>
+        <h1 class="font-displayHi text-4xl sm:text-5xl royal-gold-text tracking-wide leading-tight">
+          राजमणि देवी निवास
+        </h1>
+        <p class="font-royal text-sm sm:text-base tracking-[0.24em] uppercase text-deepUmber/85 font-bold mt-1">
+          Rajmani Devi Niwas
+        </p>
       </div>
 
       <div class="max-w-md mx-auto space-y-2.5 pt-2">
@@ -296,18 +339,27 @@
 
     <div class="ornamental-divider w-4/5 mx-auto"></div>
 
-    <!-- 2. Scratch card -->
+    <!-- 2. SCRATCH CARD -->
     <section class="space-y-4">
       <div class="space-y-1">
-        <p class="font-hindi text-lg sm:text-xl font-bold text-deepUmber">शुभ तिथि देखने के लिए स्क्रैच करें</p>
-        <p class="text-xs sm:text-sm text-warmBronze font-medium">Scratch Here to Reveal the Auspicious Date</p>
+        <p class="font-hindi text-lg sm:text-xl font-bold text-deepUmber">
+          शुभ तिथि देखने के लिए स्क्रैच करें
+        </p>
+        <p class="text-xs sm:text-sm text-warmBronze font-medium">
+          Scratch Here to Reveal the Auspicious Date
+        </p>
       </div>
 
-      <div id="scratchBox" class="relative mx-auto w-full max-w-sm h-36 sm:h-40 rounded-2xl overflow-hidden shadow-lg bg-white/70 backdrop-blur-md select-none">
+      <div class="relative mx-auto w-full max-w-sm h-36 sm:h-40 rounded-2xl overflow-hidden shadow-lg bg-white/70 backdrop-blur-md select-none">
         <div class="absolute inset-0 flex flex-col items-center justify-center p-4 text-center">
-          <p class="font-displayHi text-2xl sm:text-3xl royal-gold-text tracking-wide">दिनांक: 16 दिसम्बर 2026</p>
-          <p class="font-royal text-base sm:text-lg font-bold text-deepUmber mt-1.5">Wednesday, December 16, 2026</p>
+          <p class="font-displayHi text-2xl sm:text-3xl royal-gold-text tracking-wide">
+            दिनांक: 16 दिसम्बर 2026
+          </p>
+          <p class="font-royal text-base sm:text-lg font-bold text-deepUmber mt-1.5">
+            Wednesday, December 16, 2026
+          </p>
         </div>
+
         <canvas id="scratchCanvas" class="absolute inset-0 w-full h-full z-10 transition-opacity duration-700"></canvas>
       </div>
 
@@ -325,10 +377,12 @@
 
     <div class="ornamental-divider w-4/5 mx-auto"></div>
 
-    <!-- 3. Countdown -->
+    <!-- 3. COUNTDOWN -->
     <section class="space-y-4">
       <div class="space-y-1">
-        <h2 class="font-hindi text-xl sm:text-2xl font-bold text-deepUmber">शुभ मुहूर्त में शेष समय</h2>
+        <h2 class="font-hindi text-xl sm:text-2xl font-bold text-deepUmber">
+          शुभ मुहूर्त में शेष समय
+        </h2>
         <p class="font-royal text-xs sm:text-sm tracking-[0.18em] uppercase text-warmBronze font-bold">
           Countdown to Pooja Commencement • 16 Dec 2026, 05:00 AM IST
         </p>
@@ -348,310 +402,702 @@
           <div class="text-[11px] sm:text-xs font-bold text-warmBronze mt-2 font-hindi">मिनट / Mins</div>
         </div>
         <div class="py-3.5 px-2 rounded-2xl bg-white/70 backdrop-blur-sm shadow-sm">
-          <div id="cdSeconds" class="tabular-clock font-royal text-3xl sm:text-4xl font-bold text-deepUmber leading-none">00</div>
+          <div id="cdSeconds" class="tabular-clock font-royal text-3xl sm:text-4xl font-bold text-antiqueGold leading-none">00</div>
           <div class="text-[11px] sm:text-xs font-bold text-warmBronze mt-2 font-hindi">सेकंड / Secs</div>
         </div>
       </div>
 
-      <p id="cdDoneMsg" class="hidden font-hindi text-lg font-bold text-antiqueGold">
-        🙏 शुभ मुहूर्त आरम्भ हो चुका है 🙏
+      <p id="eventStartedMsg" class="hidden font-hindi text-base font-bold text-antiqueGold pt-1">
+        🎉 शुभ गृह प्रवेश पूजा प्रारंभ हो चुकी है!
       </p>
     </section>
 
     <div class="ornamental-divider w-4/5 mx-auto"></div>
 
-    <!-- 4. Closing -->
-    <section class="space-y-3">
-      <p class="font-hindi text-lg sm:text-xl font-bold text-deepUmber">आपके दर्शनाभिलाषी</p>
-      <p class="font-displayHi text-2xl royal-gold-text">राजमणि देवी निवास परिवार</p>
-      <p class="font-hindi text-sm text-warmBronze">
-        <!-- Yahan apna pata / venue / phone number likhein -->
-        स्थान एवं संपर्क विवरण यहाँ जोड़ें
-      </p>
-      <p class="font-hindi text-base text-antiqueGold font-bold">॥ जय श्री राम ॥</p>
+    <!-- 4. EVENT SCHEDULE -->
+    <section class="space-y-6">
+      <div class="space-y-0.5">
+        <h2 class="font-displayHi text-2xl sm:text-3xl royal-gold-text">कार्यक्रम</h2>
+        <p class="font-royal text-xs sm:text-sm tracking-[0.22em] uppercase text-warmBronze font-bold">
+          Event Schedule
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-lg mx-auto">
+        <div class="space-y-1 p-4 rounded-2xl bg-white/55 backdrop-blur-sm">
+          <div class="text-2xl mb-1">🕉️</div>
+          <h3 class="font-hindi text-lg font-bold text-deepUmber">पूजा पाठ आरम्भ</h3>
+          <p class="text-xs font-royal uppercase tracking-wider text-antiqueGold font-bold">
+            Pooja Commencement
+          </p>
+          <p class="font-hindi text-base font-bold text-warmBronze pt-1">
+            प्रातः 05:00 बजे से
+          </p>
+          <p class="text-xs text-deepUmber/80 font-medium">5:00 AM onwards</p>
+        </div>
+
+        <div class="space-y-1 p-4 rounded-2xl bg-white/55 backdrop-blur-sm">
+          <div class="text-2xl mb-1">🪔</div>
+          <h3 class="font-hindi text-lg font-bold text-deepUmber">प्रसाद एवं प्रीतिभोज</h3>
+          <p class="text-xs font-royal uppercase tracking-wider text-antiqueGold font-bold">
+            Prasad & Feast / Lunch
+          </p>
+          <p class="font-hindi text-base font-bold text-warmBronze pt-1">
+            दोपहर 02:00 बजे से
+          </p>
+          <p class="text-xs text-deepUmber/80 font-medium">2:00 PM onwards</p>
+        </div>
+      </div>
     </section>
+
+    <div class="ornamental-divider w-4/5 mx-auto"></div>
+
+    <!-- 5. HOSTS, FAMILY & VENUE -->
+    <section class="space-y-7">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div class="space-y-1">
+          <p class="text-xs font-royal uppercase tracking-widest text-antiqueGold font-bold">
+            विनीत • Hosts
+          </p>
+          <p class="font-hindi text-lg sm:text-xl font-bold text-deepUmber">
+            श्रीमती राजमणि देवी, पति - स्व. श्री बच्चा सिंह
+          </p>
+          <p class="text-xs text-warmBronze font-medium">
+            Smt. Rajmani Devi, W/o Late Shri Bachcha Singh
+          </p>
+        </div>
+
+        <div class="space-y-1">
+          <p class="text-xs font-royal uppercase tracking-widest text-antiqueGold font-bold">
+            दर्शनाभिलाषी • Awaiting Your Presence
+          </p>
+          <p class="font-hindi text-lg sm:text-xl font-bold text-deepUmber">
+            अरविन्द कुमार सिंह
+          </p>
+          <p class="text-xs text-warmBronze font-medium">
+            Arvind Kumar Singh
+          </p>
+        </div>
+      </div>
+
+      <div class="space-y-2.5">
+        <p class="text-xs font-royal uppercase tracking-widest text-antiqueGold font-bold">
+          स्वागतकर्ता • Welcoming Committee
+        </p>
+        <div class="flex flex-wrap justify-center gap-2 max-w-md mx-auto">
+          <span class="px-3.5 py-1 rounded-full bg-white/75 font-hindi text-sm font-semibold text-deepUmber shadow-xs">कमलेश सिंह</span>
+          <span class="px-3.5 py-1 rounded-full bg-white/75 font-hindi text-sm font-semibold text-deepUmber shadow-xs">अरुण सिंह</span>
+          <span class="px-3.5 py-1 rounded-full bg-white/75 font-hindi text-sm font-semibold text-deepUmber shadow-xs">कुंदन कुमार</span>
+          <span class="px-3.5 py-1 rounded-full bg-white/75 font-hindi text-sm font-semibold text-deepUmber shadow-xs">मनीष कुमार</span>
+          <span class="px-3.5 py-1 rounded-full bg-white/75 font-hindi text-sm font-semibold text-deepUmber shadow-xs">शुभम कुमार</span>
+        </div>
+      </div>
+
+      <div class="space-y-3 pt-2 max-w-md mx-auto">
+        <div class="text-2xl">📍</div>
+        <p class="font-hindi text-base sm:text-lg font-bold text-warmBronze">
+          “समस्त कार्यक्रम मेरे पैतृक निवास स्थान नवादा से सम्पन्न होगा।”
+        </p>
+        <div class="space-y-1">
+          <p class="font-hindi text-base sm:text-lg font-bold text-deepUmber">
+            गाँव - नवादा, मैनपुरा चंदा, कलेर, जिला - अरवल (बिहार)
+          </p>
+          <p class="text-xs sm:text-sm text-warmBronze font-medium">
+            Village Nawada, Mainpura Chanda, Kaler, Dist. Arwal, Bihar
+          </p>
+        </div>
+
+        <div class="pt-3 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a
+            href="https://maps.app.goo.gl/YSzxPRp374o5whVFA?g_st=ac"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-gold-foil w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-bold text-sm"
+          >
+            <span>🗺️</span>
+            <span>Open Location in Google Maps</span>
+          </a>
+
+          <button
+            onclick="downloadCalendarICS()"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full text-sm font-semibold bg-white/85 hover:bg-white text-deepUmber shadow-sm transition"
+          >
+            <span>📅</span>
+            <span>Add to Calendar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornamental-divider w-4/5 mx-auto"></div>
+
+    <!-- 6. RSVP -->
+    <section class="space-y-5 max-w-md mx-auto">
+      <div class="space-y-1">
+        <h2 class="font-displayHi text-2xl sm:text-3xl royal-gold-text">उपस्थिति पुष्टि (RSVP)</h2>
+        <p class="text-xs sm:text-sm text-warmBronze">
+          कृपया अपनी उपस्थिति की सूचना भेजें अथवा सीधे कॉल करें
+        </p>
+      </div>
+
+      <div>
+        <a
+          href="tel:+919771556399"
+          class="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-emerald-800 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition"
+        >
+          <span>📞</span>
+          <span>Call RSVP: +91 9771556399</span>
+        </a>
+      </div>
+
+      <form id="rsvpForm" onsubmit="handleRSVPSubmission(event)" class="space-y-3.5 text-left pt-2">
+        <div>
+          <label for="guestName" class="block text-xs font-bold text-deepUmber mb-1">
+            आपका शुभ नाम / Guest Name *
+          </label>
+          <input
+            type="text"
+            id="guestName"
+            required
+            placeholder="उदा. राजेश कुमार / e.g. Rajesh Kumar"
+            class="w-full px-4 py-3 rounded-xl bg-white/85 text-deepUmber placeholder-warmBronze/50 focus:outline-none focus:bg-white shadow-xs text-sm"
+          />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="guestCount" class="block text-xs font-bold text-deepUmber mb-1">
+              सदस्यों की संख्या / Number of Guests
+            </label>
+            <select
+              id="guestCount"
+              class="w-full px-3.5 py-3 rounded-xl bg-white/85 text-deepUmber focus:outline-none focus:bg-white shadow-xs text-sm"
+            >
+              <option value="1 Guest">1 Guest (स्वयं)</option>
+              <option value="2 Guests" selected>2 Guests (सपरिवार)</option>
+              <option value="3 Guests">3 Guests</option>
+              <option value="4 Guests">4 Guests</option>
+              <option value="5+ Guests">5+ Family Members</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="guestAttendance" class="block text-xs font-bold text-deepUmber mb-1">
+              उपस्थिति / Attending Status
+            </label>
+            <select
+              id="guestAttendance"
+              class="w-full px-3.5 py-3 rounded-xl bg-white/85 text-deepUmber focus:outline-none focus:bg-white shadow-xs text-sm"
+            >
+              <option value="Joyfully Attending / सपरिवार उपस्थित रहेंगे">Joyfully Attending / सपरिवार उपस्थित रहेंगे</option>
+              <option value="Sending Blessings / शुभकामनाएं भेज रहे हैं">Sending Blessings / शुभकामनाएं भेज रहे हैं</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="guestMessage" class="block text-xs font-bold text-deepUmber mb-1">
+            शुभकामना संदेश / Optional Message
+          </label>
+          <textarea
+            id="guestMessage"
+            rows="2"
+            placeholder="राजमणि देवी निवास के शुभ गृह प्रवेश की हार्दिक शुभकामनाएँ..."
+            class="w-full px-4 py-2.5 rounded-xl bg-white/85 text-deepUmber placeholder-warmBronze/50 focus:outline-none focus:bg-white shadow-xs text-sm"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          id="rsvpSubmitBtn"
+          class="btn-gold-foil w-full py-3.5 rounded-xl font-bold text-sm sm:text-base tracking-wide"
+        >
+          ✨ Submit RSVP / उपस्थिति भेजें
+        </button>
+      </form>
+
+      <div id="rsvpConfirmationCard" class="hidden rounded-2xl bg-white/90 p-4 text-center space-y-2.5 shadow-sm">
+        <p class="font-hindi text-base font-bold text-emerald-900">
+          🙏 धन्यवाद! आपकी उपस्थिति सूचना भेज दी गई है।
+        </p>
+        <p id="rsvpSummaryText" class="text-xs text-deepUmber/85 font-medium"></p>
+        <a
+          id="directMailtoFallback"
+          href="mailto:canimissuplease@gmail.com"
+          class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-deepUmber text-ivoryCanvas text-xs font-semibold hover:bg-warmBronze transition"
+        >
+          <span>✉️</span>
+          <span>Send via Email App</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="ornamental-divider w-4/5 mx-auto"></div>
+
+    <!-- 7. FOOTER -->
+    <footer class="space-y-6 pt-2">
+      <div class="space-y-2.5 max-w-md mx-auto">
+        <p class="font-hindi text-lg sm:text-xl font-bold text-deepUmber leading-relaxed">
+          आपकी उपस्थिति हमारे लिए सौभाग्य की बात होगी।<br />
+          सपरिवार पधारें, आपका हार्दिक स्वागत है।
+        </p>
+        <p class="font-royal text-base sm:text-lg italic font-semibold text-antiqueGold">
+          We look forward to celebrating with you.
+        </p>
+      </div>
+
+      <div class="pt-4 space-y-1">
+        <p class="font-hindi text-xs sm:text-sm font-bold text-deepUmber">
+          ॥ शुभम् भवतु ॥ • राजमणि देवी निवास
+        </p>
+        <p class="text-[11px] text-warmBronze">
+          श्रीमती राजमणि देवी, पति - स्व. श्री बच्चा सिंह • अरविन्द कुमार सिंह परिवार • नवादा, कलेर, अरवल (बिहार)
+        </p>
+      </div>
+    </footer>
   </main>
 
   <script>
-    /* ---------- helpers ---------- */
-    const $ = (id) => document.getElementById(id);
-    let toastTimer;
-    function showToast(msg, icon = '✨') {
-      const t = $('statusToast');
-      $('toastMsg').textContent = msg;
-      $('toastIcon').textContent = icon;
-      t.classList.remove('hidden');
-      t.classList.add('inline-flex');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        t.classList.add('hidden');
-        t.classList.remove('inline-flex');
-      }, 2600);
+    /* 1. TOAST */
+    function notifyUser(text, icon = '✨') {
+      const box = document.getElementById('statusToast');
+      document.getElementById('toastMsg').textContent = text;
+      document.getElementById('toastIcon').textContent = icon;
+      box.classList.remove('hidden');
+      box.classList.add('flex');
+      clearTimeout(window._toastTimeout);
+      window._toastTimeout = setTimeout(() => {
+        box.classList.add('hidden');
+        box.classList.remove('flex');
+      }, 3400);
     }
 
-    /* ---------- background music ---------- */
-    const bgMusic = $('bgMusic');
+    /* 2. LANGUAGE TOGGLE */
+    let langMode = 0;
+    function cycleLanguageMode() {
+      langMode = (langMode + 1) % 3;
+      const hiBlocks = document.querySelectorAll('.lang-hi');
+      const enBlocks = document.querySelectorAll('.lang-en');
+      const label = document.getElementById('langLabel');
 
-    function setMusicUI(playing) {
-      $('soundWaveBars').classList.toggle('is-playing', playing);
-      $('musicStatusLabel').textContent = playing ? 'Playing Flute' : 'Play Flute';
+      if (langMode === 0) {
+        hiBlocks.forEach((el) => (el.style.display = 'block'));
+        enBlocks.forEach((el) => (el.style.display = 'block'));
+        label.textContent = 'हिंदी + English';
+        notifyUser('हिंदी + English दोनों भाषाएँ सक्रिय', '🪔');
+      } else if (langMode === 1) {
+        hiBlocks.forEach((el) => (el.style.display = 'block'));
+        enBlocks.forEach((el) => (el.style.display = 'none'));
+        label.textContent = 'केवल हिंदी';
+        notifyUser('केवल हिंदी दृश्य सक्रिय', '🪔');
+      } else {
+        hiBlocks.forEach((el) => (el.style.display = 'none'));
+        enBlocks.forEach((el) => (el.style.display = 'block'));
+        label.textContent = 'English Only';
+        notifyUser('English view enabled', '🪔');
+      }
+    }
+
+    /* 3. BACKGROUND MUSIC */
+    const bgAudio = document.getElementById('bgMusic');
+    const musicLabel = document.getElementById('musicStatusLabel');
+    const waveBars = document.getElementById('soundWaveBars');
+    let userManuallyMuted = false;
+
+    function syncAudioUI() {
+      if (!bgAudio.paused && !bgAudio.muted) {
+        musicLabel.textContent = 'Mute Music';
+        waveBars.classList.add('is-playing');
+      } else {
+        musicLabel.textContent = 'Play Music';
+        waveBars.classList.remove('is-playing');
+      }
+    }
+
+    function attemptAutoPlayMusic() {
+      if (userManuallyMuted) return;
+      bgAudio.muted = false;
+      bgAudio.volume = 0.85;
+      const playPromise = bgAudio.play();
+      if (playPromise !== undefined) {
+        playPromise
+          .then(() => syncAudioUI())
+          .catch(() => syncAudioUI());
+      }
     }
 
     function toggleBgMusic() {
-      if (bgMusic.paused) {
-        bgMusic.play().then(() => setMusicUI(true)).catch(() => {
-          showToast('Audio file nahi mili. Path check karein.', '⚠️');
-          showAudioPicker();
-        });
+      if (bgAudio.paused || bgAudio.muted) {
+        userManuallyMuted = false;
+        bgAudio.muted = false;
+        bgAudio
+          .play()
+          .then(() => {
+            syncAudioUI();
+            notifyUser('Krishna Flute Cover playing', '🎶');
+          })
+          .catch(() => {
+            showMediaFallback('audio');
+            notifyUser('Audio file nahi mili. Path check karein ya file select karein', '🎵');
+          });
       } else {
-        bgMusic.pause();
-        setMusicUI(false);
+        userManuallyMuted = true;
+        bgAudio.pause();
+        syncAudioUI();
+        notifyUser('Background music paused', '🔇');
       }
     }
 
-    // Browser autoplay block karta hai: pehle seedha try, fail ho to pehle touch/click par chalao
-    const unlockEvents = ['click', 'touchstart', 'keydown', 'scroll'];
-    function unlockAndPlay() {
-      bgMusic.play().then(() => setMusicUI(true)).catch(() => {});
-      unlockEvents.forEach((e) => document.removeEventListener(e, unlockAndPlay));
-    }
-    bgMusic.play().then(() => setMusicUI(true)).catch(() => {
-      unlockEvents.forEach((e) => document.addEventListener(e, unlockAndPlay, { once: true, passive: true }));
-    });
-
-    // Agar koi source load na ho to manual picker dikhao
-    function showAudioPicker() {
-      $('mediaFallbackTriggers').classList.remove('hidden');
-      $('mediaFallbackTriggers').classList.add('flex');
-      $('audioPickerLabel').classList.remove('hidden');
-    }
-    const audioSources = bgMusic.querySelectorAll('source');
-    audioSources[audioSources.length - 1].addEventListener('error', showAudioPicker);
-
-    function attachLocalAudio(event) {
-      const file = event.target.files && event.target.files[0];
-      if (!file) return;
-      bgMusic.src = URL.createObjectURL(file);
-      bgMusic.load();
-      bgMusic.play().then(() => {
-        setMusicUI(true);
-        showToast('Music chal raha hai', '🎵');
-      }).catch(() => showToast('Play karne ke liye music button dabayein', '🎵'));
+    function unlockAudioOnFirstInteraction() {
+      if (!userManuallyMuted && bgAudio.paused) {
+        attemptAutoPlayMusic();
+      }
+      if (!bgAudio.paused) {
+        window.removeEventListener('pointerdown', unlockAudioOnFirstInteraction);
+        window.removeEventListener('touchstart', unlockAudioOnFirstInteraction);
+        window.removeEventListener('scroll', unlockAudioOnFirstInteraction);
+      }
     }
 
-    /* ---------- video fallback ---------- */
+    function showMediaFallback(type) {
+      const container = document.getElementById('mediaFallbackTriggers');
+      container.classList.remove('hidden');
+      container.classList.add('flex');
+      if (type === 'video') {
+        document.getElementById('videoPickerLabel').classList.remove('hidden');
+      } else if (type === 'audio') {
+        document.getElementById('audioPickerLabel').classList.remove('hidden');
+      }
+    }
+
+    // Error source element par aata hai, isliye <source> par sunna zaroori hai
+    const audioSource = bgAudio.querySelector('source');
+    if (audioSource) audioSource.addEventListener('error', () => showMediaFallback('audio'));
+    bgAudio.addEventListener('error', () => showMediaFallback('audio'));
+
     function handleVideoError() {
-      $('ganeshaVideo').classList.add('hidden');
-      const fb = $('ganeshaVideoFallback');
-      fb.classList.remove('hidden');
-      fb.classList.add('flex');
-      $('mediaFallbackTriggers').classList.remove('hidden');
-      $('mediaFallbackTriggers').classList.add('flex');
-      $('videoPickerLabel').classList.remove('hidden');
+      document.getElementById('ganeshaVideo').classList.add('hidden');
+      document.getElementById('ganeshaVideoFallback').classList.remove('hidden');
+      document.getElementById('ganeshaVideoFallback').classList.add('flex');
+      showMediaFallback('video');
     }
-    function attachLocalVideo(event) {
-      const file = event.target.files && event.target.files[0];
+
+    function attachLocalVideo(e) {
+      const file = e.target.files[0];
       if (!file) return;
-      const v = $('ganeshaVideo');
-      v.src = URL.createObjectURL(file);
-      v.classList.remove('hidden');
-      $('ganeshaVideoFallback').classList.add('hidden');
-      $('ganeshaVideoFallback').classList.remove('flex');
-      v.play().catch(() => {});
+      const videoEl = document.getElementById('ganeshaVideo');
+      videoEl.src = URL.createObjectURL(file);
+      videoEl.classList.remove('hidden');
+      document.getElementById('ganeshaVideoFallback').classList.add('hidden');
+      videoEl.play();
+      notifyUser('Lord Ganesha video loaded!', '🪔');
     }
 
-    /* ---------- language toggle ---------- */
-    const langModes = [
-      { label: 'हिंदी + English', hi: true, en: true },
-      { label: 'सिर्फ़ हिंदी', hi: true, en: false },
-      { label: 'English only', hi: false, en: true },
-    ];
-    let langIndex = 0;
-    function cycleLanguageMode() {
-      langIndex = (langIndex + 1) % langModes.length;
-      const m = langModes[langIndex];
-      $('langLabel').textContent = m.label;
-      document.querySelectorAll('.lang-hi').forEach((el) => (el.style.display = m.hi ? '' : 'none'));
-      document.querySelectorAll('.lang-en').forEach((el) => (el.style.display = m.en ? '' : 'none'));
+    function attachLocalAudio(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      bgAudio.src = URL.createObjectURL(file);
+      userManuallyMuted = false;
+      bgAudio.play().then(syncAudioUI);
+      notifyUser('Flute audio loaded & playing!', '🎶');
     }
 
-    /* ---------- confetti ---------- */
-    const confettiCanvas = $('confettiCanvas');
-    const cctx = confettiCanvas.getContext('2d');
-    let particles = [];
-    let confettiRunning = false;
-
-    function resizeConfetti() {
-      confettiCanvas.width = window.innerWidth;
-      confettiCanvas.height = window.innerHeight;
-    }
-    window.addEventListener('resize', resizeConfetti);
-    resizeConfetti();
-
-    function launchConfetti() {
-      const colors = ['#A8792A', '#D6B162', '#C59B45', '#7C5D38', '#FFFFFF', '#E9DEC9'];
-      for (let i = 0; i < 140; i++) {
-        particles.push({
-          x: window.innerWidth / 2,
-          y: window.innerHeight / 3,
-          vx: (Math.random() - 0.5) * 12,
-          vy: Math.random() * -11 - 2,
-          size: Math.random() * 6 + 4,
-          rot: Math.random() * Math.PI,
-          vr: (Math.random() - 0.5) * 0.3,
-          color: colors[Math.floor(Math.random() * colors.length)],
-          life: 0,
-        });
-      }
-      if (!confettiRunning) {
-        confettiRunning = true;
-        requestAnimationFrame(stepConfetti);
-      }
-    }
-    function stepConfetti() {
-      cctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
-      particles.forEach((p) => {
-        p.vy += 0.28;
-        p.x += p.vx;
-        p.y += p.vy;
-        p.rot += p.vr;
-        p.life++;
-        cctx.save();
-        cctx.translate(p.x, p.y);
-        cctx.rotate(p.rot);
-        cctx.globalAlpha = Math.max(0, 1 - p.life / 150);
-        cctx.fillStyle = p.color;
-        cctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
-        cctx.restore();
-      });
-      particles = particles.filter((p) => p.life < 150 && p.y < confettiCanvas.height + 20);
-      if (particles.length) {
-        requestAnimationFrame(stepConfetti);
-      } else {
-        confettiRunning = false;
-        cctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
-      }
+    /* WELCOME SCREEN: tap par music + video dono shuru */
+    function openInvitation() {
+      attemptAutoPlayMusic();
+      const v = document.getElementById('ganeshaVideo');
+      if (v && v.paused) v.play().catch(() => {});
+      const o = document.getElementById('welcomeOverlay');
+      o.style.opacity = '0';
+      o.style.pointerEvents = 'none';
+      setTimeout(() => o.remove(), 750);
     }
 
-    /* ---------- scratch card ---------- */
-    const scratchCanvas = $('scratchCanvas');
-    const sctx = scratchCanvas.getContext('2d', { willReadFrequently: true });
-    let scratching = false;
-    let revealed = false;
-    let lastCheck = 0;
+    /* 4. SCRATCH CARD */
+    const scratchCanvas = document.getElementById('scratchCanvas');
+    const scratchCtx = scratchCanvas.getContext('2d', { willReadFrequently: true });
+    let isScratching = false;
+    let isDateRevealed = false;
 
-    function paintFoil() {
-      const box = $('scratchBox');
-      const w = box.clientWidth;
-      const h = box.clientHeight;
-      const dpr = window.devicePixelRatio || 1;
-      scratchCanvas.width = w * dpr;
-      scratchCanvas.height = h * dpr;
-      sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      sctx.globalCompositeOperation = 'source-over';
+    function initScratchFoil() {
+      const rect = scratchCanvas.parentElement.getBoundingClientRect();
+      scratchCanvas.width = rect.width;
+      scratchCanvas.height = rect.height;
 
-      const g = sctx.createLinearGradient(0, 0, w, h);
-      g.addColorStop(0, '#CDB58A');
-      g.addColorStop(0.3, '#F1E2B8');
-      g.addColorStop(0.5, '#D6B162');
-      g.addColorStop(0.75, '#F3E7C6');
-      g.addColorStop(1, '#B8934F');
-      sctx.fillStyle = g;
-      sctx.fillRect(0, 0, w, h);
+      const grad = scratchCtx.createLinearGradient(0, 0, scratchCanvas.width, scratchCanvas.height);
+      grad.addColorStop(0, '#B89146');
+      grad.addColorStop(0.28, '#E8D2A0');
+      grad.addColorStop(0.55, '#C5A059');
+      grad.addColorStop(0.82, '#F0DEC0');
+      grad.addColorStop(1, '#9E7835');
 
-      // soft sparkle dots
-      for (let i = 0; i < 70; i++) {
-        sctx.fillStyle = `rgba(255,255,255,${Math.random() * 0.35})`;
-        sctx.beginPath();
-        sctx.arc(Math.random() * w, Math.random() * h, Math.random() * 2.2 + 0.4, 0, Math.PI * 2);
-        sctx.fill();
-      }
+      scratchCtx.globalCompositeOperation = 'source-over';
+      scratchCtx.fillStyle = grad;
+      scratchCtx.fillRect(0, 0, scratchCanvas.width, scratchCanvas.height);
 
-      sctx.fillStyle = 'rgba(92,64,30,0.85)';
-      sctx.font = '600 15px "Plus Jakarta Sans", sans-serif';
-      sctx.textAlign = 'center';
-      sctx.textBaseline = 'middle';
-      sctx.fillText('✨ Scratch Here ✨', w / 2, h / 2);
+      scratchCtx.fillStyle = '#3E2B16';
+      scratchCtx.textAlign = 'center';
+      scratchCtx.font = 'bold 16px "Noto Serif Devanagari", serif';
+      scratchCtx.fillText('✨ शुभ तिथि देखने के लिए स्क्रैच करें ✨', scratchCanvas.width / 2, scratchCanvas.height / 2 - 7);
+
+      scratchCtx.font = '600 11.5px "Plus Jakarta Sans", sans-serif';
+      scratchCtx.fillText('Scratch Here to Reveal the Auspicious Date', scratchCanvas.width / 2, scratchCanvas.height / 2 + 16);
     }
 
-    function scratchAt(clientX, clientY) {
+    function getPointerXY(e) {
       const rect = scratchCanvas.getBoundingClientRect();
-      const x = clientX - rect.left;
-      const y = clientY - rect.top;
-      sctx.globalCompositeOperation = 'destination-out';
-      sctx.beginPath();
-      sctx.arc(x, y, 22, 0, Math.PI * 2);
-      sctx.fill();
+      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+      const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+      return { x: clientX - rect.left, y: clientY - rect.top };
     }
 
-    function checkScratchProgress() {
-      const now = performance.now();
-      if (now - lastCheck < 120) return;
-      lastCheck = now;
-      const { width, height } = scratchCanvas;
-      const data = sctx.getImageData(0, 0, width, height).data;
+    function scratchSpot(x, y) {
+      if (isDateRevealed) return;
+      scratchCtx.globalCompositeOperation = 'destination-out';
+      scratchCtx.beginPath();
+      scratchCtx.arc(x, y, 28, 0, Math.PI * 2);
+      scratchCtx.fill();
+      measureScratchPercentage();
+    }
+
+    let checkTick = 0;
+    function measureScratchPercentage() {
+      checkTick++;
+      if (checkTick % 5 !== 0) return;
+
+      const data = scratchCtx.getImageData(0, 0, scratchCanvas.width, scratchCanvas.height).data;
       let cleared = 0;
-      let total = 0;
-      for (let i = 3; i < data.length; i += 16) { // har 4th pixel sample
-        total++;
+      const totalSampled = data.length / 16;
+
+      for (let i = 3; i < data.length; i += 16) {
         if (data[i] < 128) cleared++;
       }
-      const pct = Math.round((cleared / total) * 100);
-      $('scratchPercentText').textContent = `Scratched: ${pct}% (60% to reveal)`;
-      if (pct >= 60) finishScratchReveal(false);
+
+      const pct = Math.min(100, Math.round((cleared / totalSampled) * 100));
+      document.getElementById('scratchPercentText').textContent = `Scratched: ${pct}% (60% to reveal)`;
+
+      if (pct >= 60) {
+        finishScratchReveal(false);
+      }
     }
 
-    function finishScratchReveal(manual) {
-      if (revealed) return;
-      revealed = true;
+    function finishScratchReveal(instant = false) {
+      if (isDateRevealed) return;
+      isDateRevealed = true;
       scratchCanvas.style.opacity = '0';
-      scratchCanvas.style.pointerEvents = 'none';
-      $('scratchPercentText').textContent = 'Date revealed 🎉';
-      $('revealNowBtn').classList.add('hidden');
-      launchConfetti();
-      showToast('शुभ तिथि: 16 दिसम्बर 2026', '🙏');
+      setTimeout(() => {
+        scratchCanvas.style.display = 'none';
+      }, 700);
+      document.getElementById('scratchPercentText').textContent = '🎉 शुभ तिथि: 16 दिसम्बर 2026!';
+      document.getElementById('revealNowBtn').classList.add('hidden');
+      fireGoldenConfetti();
+      if (!instant) {
+        notifyUser('शुभ तिथि: 16 दिसम्बर 2026 (बुधवार)', '🎊');
+      }
     }
 
-    scratchCanvas.addEventListener('pointerdown', (e) => {
-      if (revealed) return;
-      scratching = true;
-      scratchCanvas.setPointerCapture(e.pointerId);
-      scratchAt(e.clientX, e.clientY);
+    scratchCanvas.addEventListener('mousedown', (e) => {
+      isScratching = true;
+      const { x, y } = getPointerXY(e);
+      scratchSpot(x, y);
     });
-    scratchCanvas.addEventListener('pointermove', (e) => {
-      if (!scratching || revealed) return;
-      scratchAt(e.clientX, e.clientY);
-      checkScratchProgress();
+    window.addEventListener('mousemove', (e) => {
+      if (!isScratching) return;
+      const { x, y } = getPointerXY(e);
+      scratchSpot(x, y);
     });
-    ['pointerup', 'pointercancel', 'pointerleave'].forEach((ev) =>
-      scratchCanvas.addEventListener(ev, () => {
-        if (scratching) checkScratchProgress();
-        scratching = false;
-      })
-    );
+    window.addEventListener('mouseup', () => (isScratching = false));
 
-    paintFoil();
-    window.addEventListener('resize', () => { if (!revealed) paintFoil(); });
+    scratchCanvas.addEventListener('touchstart', (e) => {
+      isScratching = true;
+      const { x, y } = getPointerXY(e);
+      scratchSpot(x, y);
+    }, { passive: true });
+    scratchCanvas.addEventListener('touchmove', (e) => {
+      if (!isScratching) return;
+      const { x, y } = getPointerXY(e);
+      scratchSpot(x, y);
+    }, { passive: true });
+    scratchCanvas.addEventListener('touchend', () => (isScratching = false));
 
-    /* ---------- countdown ---------- */
-    const targetTime = new Date('2026-12-16T05:00:00+05:30').getTime();
-    const pad = (n) => String(n).padStart(2, '0');
+    /* 5. CONFETTI */
+    function fireGoldenConfetti() {
+      const canvas = document.getElementById('confettiCanvas');
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
 
-    function tickCountdown() {
-      const diff = targetTime - Date.now();
+      const colors = ['#A8792A', '#C5A059', '#E8D2A0', '#7C5D38', '#FFFDF9'];
+      const particles = Array.from({ length: 95 }, () => ({
+        x: canvas.width / 2 + (Math.random() - 0.5) * 180,
+        y: canvas.height * 0.44,
+        vx: (Math.random() - 0.5) * 12,
+        vy: Math.random() * -11 - 3,
+        w: Math.random() * 8 + 4,
+        h: Math.random() * 5 + 3,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        rot: Math.random() * 360,
+        vRot: (Math.random() - 0.5) * 11,
+      }));
+
+      let frame = 0;
+      function animate() {
+        frame++;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach((p) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.34;
+          p.rot += p.vRot;
+
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        });
+
+        if (frame < 130) {
+          requestAnimationFrame(animate);
+        } else {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+      }
+      animate();
+    }
+
+    /* 6. COUNTDOWN */
+    const targetPoojaTime = new Date('2026-12-16T05:00:00+05:30').getTime();
+
+    function updateLiveCountdown() {
+      const now = Date.now();
+      const diff = targetPoojaTime - now;
+
       if (diff <= 0) {
-        $('cdDays').textContent = $('cdHours').textContent = $('cdMinutes').textContent = $('cdSeconds').textContent = '00';
-        $('cdDoneMsg').classList.remove('hidden');
+        document.getElementById('cdDays').textContent = '00';
+        document.getElementById('cdHours').textContent = '00';
+        document.getElementById('cdMinutes').textContent = '00';
+        document.getElementById('cdSeconds').textContent = '00';
+        document.getElementById('eventStartedMsg').classList.remove('hidden');
         return;
       }
-      const s = Math.floor(diff / 1000);
-      $('cdDays').textContent = pad(Math.floor(s / 86400));
-      $('cdHours').textContent = pad(Math.floor((s % 86400) / 3600));
-      $('cdMinutes').textContent = pad(Math.floor((s % 3600) / 60));
-      $('cdSeconds').textContent = pad(s % 60);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cdDays').textContent = String(days).padStart(2, '0');
+      document.getElementById('cdHours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cdMinutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('cdSeconds').textContent = String(seconds).padStart(2, '0');
     }
-    tickCountdown();
-    setInterval(tickCountdown, 1000);
+
+    setInterval(updateLiveCountdown, 1000);
+    updateLiveCountdown();
+
+    /* 7. RSVP */
+    async function handleRSVPSubmission(e) {
+      e.preventDefault();
+      const name = document.getElementById('guestName').value.trim();
+      const count = document.getElementById('guestCount').value;
+      const attendance = document.getElementById('guestAttendance').value;
+      const message = document.getElementById('guestMessage').value.trim();
+
+      if (!name) return;
+
+      const btn = document.getElementById('rsvpSubmitBtn');
+      const prevText = btn.textContent;
+      btn.textContent = 'Sending RSVP...';
+      btn.disabled = true;
+
+      const mailSubject = encodeURIComponent(`Griha Pravesh RSVP: ${name} (${count})`);
+      const mailBody = encodeURIComponent(
+        `॥ श्री गणेशाय नमः ॥\n` +
+        `राजमणि देवी निवास - शुभ गृह प्रवेश (16 दिसम्बर 2026)\n\n` +
+        `Guest Name: ${name}\n` +
+        `Number of Guests: ${count}\n` +
+        `Attending Status: ${attendance}\n` +
+        `Blessings / Note: ${message || 'हार्दिक शुभकामनाएँ!'}\n`
+      );
+      const mailtoLink = `mailto:canimissuplease@gmail.com?subject=${mailSubject}&body=${mailBody}`;
+      document.getElementById('directMailtoFallback').href = mailtoLink;
+
+      try {
+        await fetch('https://formsubmit.co/ajax/canimissuplease@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            _subject: `Griha Pravesh RSVP - ${name} (${attendance})`,
+            _captcha: 'false',
+            _template: 'table',
+            Event: 'राजमणि देवी निवास - शुभ गृह प्रवेश (16 December 2026)',
+            Guest_Name: name,
+            Number_of_Guests: count,
+            Attending_Status: attendance,
+            Blessing_Message: message || 'शुभकामनाएँ!',
+          }),
+        });
+      } catch (err) {
+        // Mailto backup button remains visible
+      }
+
+      const confirmCard = document.getElementById('rsvpConfirmationCard');
+      document.getElementById('rsvpSummaryText').textContent = `${name} • ${count} • ${attendance}`;
+      confirmCard.classList.remove('hidden');
+
+      document.getElementById('rsvpForm').reset();
+      btn.textContent = prevText;
+      btn.disabled = false;
+      notifyUser(`धन्यवाद ${name} जी! आपकी RSVP सूचना भेज दी गई है।`, '🙏');
+    }
+
+    /* 8. CALENDAR .ICS */
+    function downloadCalendarICS() {
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Rajmani Devi Niwas//Griha Pravesh 2026//EN',
+        'BEGIN:VEVENT',
+        'DTSTART:20261215T233000Z',
+        'DTEND:20261216T113000Z',
+        'SUMMARY:शुभ गृह प्रवेश - राजमणि देवी निवास (Griha Pravesh)',
+        'DESCRIPTION:पूजा पाठ आरम्भ: प्रातः 05:00 बजे से | प्रसाद एवं प्रीतिभोज: दोपहर 02:00 बजे से। विनीत: श्रीमती राजमणि देवी, पति - स्व. श्री बच्चा सिंह। दर्शनाभिलाषी: अरविन्द कुमार सिंह। RSVP: +91 9771556399',
+        'LOCATION:गाँव - नवादा, मैनपुरा चंदा, कलेर, जिला - अरवल (बिहार)',
+        'END:VEVENT',
+        'END:VCALENDAR',
+      ].join('\r\n');
+
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Rajmani-Devi-Niwas-Griha-Pravesh-16-Dec-2026.ics';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      notifyUser('Calendar reminder (.ics) downloaded!', '📅');
+    }
+
+    /* 9. INIT */
+    window.addEventListener('load', () => {
+      initScratchFoil();
+      attemptAutoPlayMusic();
+      window.addEventListener('pointerdown', unlockAudioOnFirstInteraction);
+      window.addEventListener('touchstart', unlockAudioOnFirstInteraction, { passive: true });
+      window.addEventListener('scroll', unlockAudioOnFirstInteraction, { passive: true });
+    });
+
+    window.addEventListener('resize', () => {
+      if (!isDateRevealed) {
+        initScratchFoil();
+      }
+    });
   </script>
 </body>
 </html>
